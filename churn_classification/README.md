@@ -42,3 +42,15 @@ churn_classification/
 pip install -r gui/requirements.txt
 python gui/app.py
 ```
+
+## Team Members
+
+| # | Name | Student ID |
+| :---: | :--- | :---: |
+| 1 | Gerges Attia Wakem | `241008972` |
+| 2 | Mina Saber | `241008628` |
+| 3 | Mohamed Ali Saleh | `241009089` |
+| 4 | Fady Mosa Noshy | `241008650` |
+| 5 | Kenzy Adnan Salah | `241009106` |
+| 6 | Sara Mostafa Abdallah | `241009165` |
+| 7 | Nafesa Ahmed Abdalaziz | `241009062` |
